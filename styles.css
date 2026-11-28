@@ -1099,6 +1099,26 @@ ul {
   color: var(--color-text-primary);
 }
 
+.footer-brainville {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.footer-brainville a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+}
+
+.footer-brainville a img {
+  display: block;
+}
+
+.footer-brainville a:hover img {
+  opacity: 0.8;
+}
+
 .footer-copy {
   font-size: 0.875rem;
   color: var(--color-text-secondary);
