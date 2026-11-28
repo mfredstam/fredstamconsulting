@@ -112,9 +112,7 @@ test.describe('Booking link', () => {
     await page.goto('/');
   });
 
-  test('intro call button is present in contact section with correct href', async ({
-    page,
-  }) => {
+  test('intro call button is present in contact section with correct href', async ({ page }) => {
     const btn = page.locator(
       '#contact a.btn[href="https://calendar.app.google/rnSpPJT3fTj9bpxi9"]',
     );
@@ -141,5 +139,47 @@ test.describe('Booking link', () => {
   test('contact description mentions booking via Google Calendar', async ({ page }) => {
     const desc = page.locator('#contact .contact-desc').nth(0);
     await expect(desc).toContainText('book a meeting directly via Google Calendar');
+  });
+});
+
+test.describe('Brainville profile link', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.goto('/');
+  });
+
+  test('footer has a link to the Fredstam Consulting Brainville profile', async ({ page }) => {
+    const link = page.locator(
+      '.footer-brainville a[href="https://www.brainville.com/en/SE/FredstamConsulting"]',
+    );
+    await expect(link).toHaveCount(1);
+  });
+
+  test('link opens in new tab with noopener noreferrer and descriptive aria-label', async ({
+    page,
+  }) => {
+    const link = page.locator('.footer-brainville a');
+    await expect(link).toHaveAttribute('target', '_blank');
+    await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    const label = await link.getAttribute('aria-label');
+    expect(label).toContain('Brainville');
+    expect(label).toContain('opens in new tab');
+  });
+
+  test('link contains the OnDark Brainville badge rendered at 24x24', async ({ page }) => {
+    const img = page.locator('.footer-brainville a img');
+    await expect(img).toHaveCount(1);
+    await expect(img).toHaveAttribute(
+      'src',
+      'https://www.brainville.com/Content/Images/SocialMedia/OnDark_Flat_WithRectangle.svg',
+    );
+    await expect(img).toHaveAttribute('width', '24');
+    await expect(img).toHaveAttribute('height', '24');
+  });
+
+  test('only the word "Brainville" is linked; the full sentence stays intact', async ({ page }) => {
+    const container = page.locator('.footer-brainville');
+    await expect(container).toContainText('Check out our company profile on Brainville');
+    await expect(page.locator('.footer-brainville a')).toHaveText(/Brainville/);
+    await expect(page.locator('.footer-brainville a')).toHaveCount(1);
   });
 });
