@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512" viewBox="0 0 512 512"
+     role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Fredstam Consulting F CPU icon</title>
+  <desc id="icon-desc">An open CPU outline with two top pins, two bottom pins, and three left pins. A soft-filled shield sits inside the CPU. The F stem forms the right edge with cutouts above and below, and its two arms are the right-side pins.</desc>
+  <rect id="background" x="0" y="0" width="512" height="512" fill="#1a1d23"/>
+  <g id="soc-cpu-icon">
+    <g id="chip-pins" fill="#5a9bf5">
+      <rect id="pin-top-1" x="156" y="26" width="24" height="54" rx="8"/>
+      <rect id="pin-top-2" x="284" y="26" width="24" height="54" rx="8"/>
+      <rect id="pin-bottom-1" x="156" y="432" width="24" height="54" rx="8"/>
+      <rect id="pin-bottom-2" x="284" y="432" width="24" height="54" rx="8"/>
+      <rect id="pin-left-1" x="26" y="164" width="54" height="24" rx="8"/>
+      <rect id="pin-left-2" x="26" y="248" width="54" height="24" rx="8"/>
+      <rect id="pin-left-3" x="26" y="332" width="54" height="24" rx="8"/>
+    </g>
+    <path id="chip-package"
+          d="M384 132 C384 105.49 362.51 80 336 80 H128 C101.49 80 80 101.49 80 128 V384 C80 410.51 101.49 432 128 432 H336 C362.51 432 384 414.51 384 388"
+          fill="none" stroke="#5a9bf5" stroke-width="20"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="interior-shield" stroke-linecap="round" stroke-linejoin="round">
+      <path id="interior-shield-shape" d="M164 168H300V232C300 280 274 316 232 342C190 316 164 280 164 232Z"
+            fill="#5a9bf5" fill-opacity="0.26"
+            stroke="#5a9bf5" stroke-opacity="0.88" stroke-width="10"/>
+    </g>
+    <g id="f-monogram" fill="none" stroke="#55ada6" stroke-width="24"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path id="f-stem-cpu-right-edge" d="M384 344V176"/>
+      <path id="pin-right-f-top" d="M384 176H468"/>
+      <path id="pin-right-f-middle" d="M384 260H468"/>
+    </g>
+  </g>
+</svg>

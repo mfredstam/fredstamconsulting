@@ -250,7 +250,14 @@ ul {
   flex-shrink: 0;
 }
 
-.site-logo span[aria-hidden] {
+.site-logo-full {
+  display: none;
+  width: 256px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.site-logo-compact-icon {
   display: flex;
   flex-shrink: 0;
 }
@@ -265,6 +272,22 @@ ul {
   white-space: nowrap;
 }
 
+/* Transparent artwork has built-in spacing; 128px preserves over 16px around visible ink. */
+@media (min-width: 360px) {
+  :root {
+    --navbar-height: 8rem;
+  }
+
+  .site-logo-full {
+    display: block;
+  }
+
+  .site-logo-compact-icon,
+  .site-logo .logo-text {
+    display: none;
+  }
+}
+
 /* Nav list */
 .site-nav {
   display: flex;
@@ -275,6 +298,12 @@ ul {
   display: flex;
   gap: var(--space-8);
   align-items: center;
+}
+
+@media (min-width: 768px) and (max-width: 899px) {
+  .nav-list {
+    gap: var(--space-4);
+  }
 }
 
 .nav-link {
@@ -317,6 +346,7 @@ ul {
   min-height: 40px;
   padding: 0.5rem 1.125rem;
   font-size: 0.875rem;
+  white-space: nowrap;
 }
 
 /* Hamburger button */

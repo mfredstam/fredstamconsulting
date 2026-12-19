@@ -41,11 +41,9 @@
     <link rel="canonical" href="https://fredstamconsulting.se/" />
     <meta name="theme-color" content="#1A1D23" />
     <meta name="color-scheme" content="dark" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234A6FA5'/%3E%3Crect x='10' y='10' width='12' height='12' rx='1.5' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='13' y1='10' x2='13' y2='6' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='19' y1='10' x2='19' y2='6' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='13' y1='22' x2='13' y2='26' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='19' y1='22' x2='19' y2='26' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='10' y1='13' x2='6' y2='13' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='10' y1='16' x2='6' y2='16' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='10' y1='19' x2='6' y2='19' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='22' y1='13' x2='26' y2='13' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='22' y1='16' x2='26' y2='16' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='22' y1='19' x2='26' y2='19' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E"
-    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="favicon-16.png" type="image/png" sizes="16x16" />
     <title>Safety-Critical Embedded Software Engineering | Fredstam Consulting</title>
     <link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/inter-bold.woff2" as="font" type="font/woff2" crossorigin />
@@ -133,115 +131,61 @@
     <header class="site-header" role="banner">
       <div class="container header-inner">
         <a class="site-logo" href="#intro" aria-label="Marcus Fredstam — home">
-          <span aria-hidden="true">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
-              <rect width="32" height="32" rx="8" fill="#4A6FA5" />
+          <img
+            class="site-logo-full"
+            src="logo-navbar.svg"
+            alt="Fredstam Consulting"
+            width="256"
+            height="110"
+          />
+          <span class="site-logo-compact-icon" aria-hidden="true">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="32"
+              height="32"
+              viewBox="0 0 512 512"
+              aria-hidden="true"
+            >
               <rect
-                x="10"
-                y="10"
-                width="12"
-                height="12"
-                rx="1.5"
-                fill="none"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
+                id="navbar-icon-background"
+                x="0"
+                y="0"
+                width="512"
+                height="512"
+                fill="#1a1d23"
               />
-              <!-- Top pins (2) -->
-              <line
-                x1="13"
-                y1="10"
-                x2="13"
-                y2="6"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <line
-                x1="19"
-                y1="10"
-                x2="19"
-                y2="6"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <!-- Bottom pins (2) -->
-              <line
-                x1="13"
-                y1="22"
-                x2="13"
-                y2="26"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <line
-                x1="19"
-                y1="22"
-                x2="19"
-                y2="26"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <!-- Left pins (3) -->
-              <line
-                x1="10"
-                y1="13"
-                x2="6"
-                y2="13"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <line
-                x1="10"
-                y1="16"
-                x2="6"
-                y2="16"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <line
-                x1="10"
-                y1="19"
-                x2="6"
-                y2="19"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <!-- Right pins (3) -->
-              <line
-                x1="22"
-                y1="13"
-                x2="26"
-                y2="13"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <line
-                x1="22"
-                y1="16"
-                x2="26"
-                y2="16"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <line
-                x1="22"
-                y1="19"
-                x2="26"
-                y2="19"
-                stroke="#fff"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
+              <g id="navbar-soc-cpu-icon">
+                <g id="navbar-chip-pins" fill="#5a9bf5">
+                  <rect id="navbar-pin-top-1" x="152" y="26" width="32" height="54" rx="8" />
+                  <rect id="navbar-pin-top-2" x="280" y="26" width="32" height="54" rx="8" />
+                  <rect id="navbar-pin-bottom-1" x="152" y="432" width="32" height="54" rx="8" />
+                  <rect id="navbar-pin-bottom-2" x="280" y="432" width="32" height="54" rx="8" />
+                  <rect id="navbar-pin-left-1" x="26" y="160" width="54" height="32" rx="8" />
+                  <rect id="navbar-pin-left-2" x="26" y="244" width="54" height="32" rx="8" />
+                  <rect id="navbar-pin-left-3" x="26" y="328" width="54" height="32" rx="8" />
+                </g>
+                <path
+                  id="navbar-chip-package"
+                  d="M384 116 C384 89.49 362.51 80 336 80 H128 C101.49 80 80 101.49 80 128 V384 C80 410.51 101.49 432 128 432 H336 C362.51 432 384 430.51 384 404"
+                  fill="none"
+                  stroke="#5a9bf5"
+                  stroke-width="24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <g
+                  id="navbar-f-monogram"
+                  fill="none"
+                  stroke="#55ada6"
+                  stroke-width="32"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path id="navbar-f-stem-cpu-right-edge" d="M384 344V176" />
+                  <path id="navbar-pin-right-f-top" d="M384 176H468" />
+                  <path id="navbar-pin-right-f-middle" d="M384 260H468" />
+                </g>
+              </g>
             </svg>
           </span>
           <span class="logo-text">Fredstam Consulting</span>
